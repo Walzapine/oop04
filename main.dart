@@ -4,7 +4,7 @@ import 'teilnehmer.dart';
 void main() {
   final lena  = Teilnehmer(vorname: 'Lena',  nachname: 'Müller',  geschlecht: Geschlecht.weiblich);
   final andre = Teilnehmer(vorname: 'Andre', nachname: 'Schmidt', geschlecht: Geschlecht.maennlich);
-  final max = Teilnehmer(vorname: 'Max', nachname: 'Mustermann',  geschlecht: Geschlecht.weiblich);
+  final max = Teilnehmer(vorname: 'Max', nachname: 'Mustermann',  geschlecht: Geschlecht.maennlich);
   final tim   = Teilnehmer(vorname: 'Tim',   nachname: 'Bauer',   geschlecht: Geschlecht.maennlich);
   final nora  = Teilnehmer(vorname: 'Nora',  nachname: 'Kaiser',   geschlecht: Geschlecht.weiblich);
 
